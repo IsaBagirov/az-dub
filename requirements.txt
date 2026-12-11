@@ -1,0 +1,5 @@
+﻿numpy>=1.26
+sounddevice>=0.4.6
+SoundCard>=0.4.3
+soxr>=0.3.7
+websockets>=12.0
