@@ -1,0 +1,23 @@
+﻿.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# Lokal sirrlər / şəxsi konfiq
+config.json
+.env
+.env.*
+
+# Müvəqqəti / lokal fayllar
+debug.wav
+*.log
+_dump.txt
+_out.txt
+nul
+
+# IDE
+.vscode/
+.idea/

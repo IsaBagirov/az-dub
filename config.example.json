@@ -1,0 +1,9 @@
+﻿{
+  "api_key": "BURAYA_GEMINI_API_ACARINI_YAPISDIR",
+  "model": "gemini-4-live-translate",
+  "target_language": "az",
+  "capture_device": "CABLE Output (VB-Audio Virtual Cable)",
+  "output_device": "",
+  "volume": 1.0,
+  "echo_target": true
+}
